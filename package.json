@@ -101,7 +101,7 @@
     "access": "public"
   },
   "dependencies": {
-    "@floating-ui/vue": "^1.0.0"
+    "@floating-ui/vue": "^2.0.1"
   },
   "peerDependencies": {
     "@nuxt/kit": "^3.0.0 || ^4.0.0",
