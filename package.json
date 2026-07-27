@@ -125,7 +125,7 @@
     "commit-and-tag-version": "^12.7.1",
     "@nuxt/kit": "^4.4.2",
     "@nuxt/schema": "^4.4.2",
-    "@size-limit/preset-small-lib": "^12.1.0",
+    "@size-limit/preset-small-lib": "^13.0.1",
     "@tsconfig/node24": "^24.0.4",
     "@types/node": "^24.12.2",
     "@vitejs/plugin-vue": "^6.0.6",
